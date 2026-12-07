@@ -11,8 +11,8 @@ import { ToastContainer, toast } from 'react-toastify';
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Averon Trust Bank',
-  description: 'Averon Trust Bank | Global Financial Institution'
+  title: 'SterlingCB',
+  description: 'SterlingCB | Global Financial Institution'
 }
 
 export default async function RootLayout({
